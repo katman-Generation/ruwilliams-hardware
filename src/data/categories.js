@@ -1,0 +1,101 @@
+
+import {
+  Wrench,
+  Zap,
+  PaintBucket,
+  Hammer,
+  BrickWall,
+  Bath,
+  DoorOpen,
+  Trees,
+  Sun,
+  BatteryCharging,
+  Power,
+} from 'lucide-react';
+
+export const categories = [
+  {
+    id: 'plumbing',
+    name: 'Plumbing',
+    description: 'Pipes, taps, fittings and plumbing supplies.',
+    icon: Wrench,
+    image: 'images/categories/plumbing.jpg',
+  },
+  {
+    id: 'electrical',
+    name: 'Electrical',
+    description: 'Cables, switches, sockets and lighting.',
+    icon: Zap,
+    image: 'images/categories/electrical.jpg',
+  },
+  {
+    id: 'paints',
+    name: 'Paints & Accessories',
+    description: 'Paints, brushes, rollers and accessories.',
+    icon: PaintBucket,
+    image: 'images/categories/paints.jpg',
+  },
+  {
+    id: 'tools',
+    name: 'Hardware Tools',
+    description: 'Hand tools, power tools and equipment.',
+    icon: Hammer,
+    image: 'images/categories/tools.jpg',
+  },
+  {
+    id: 'building',
+    name: 'Building Materials',
+    description: 'Materials for construction projects.',
+    icon: BrickWall,
+    image: 'images/categories/building.jpg',
+  },
+  {
+    id: 'bathroom',
+    name: 'Bathroom & Sanitary',
+    description: 'Basins, toilets, showers and fittings.',
+    icon: Bath,
+    image: 'images/categories/bathroom.jpg',
+  },
+  {
+    id: 'doors',
+    name: 'Doors & Windows',
+    description: 'Doors, windows and related fittings.',
+    icon: DoorOpen,
+    image: 'images/categories/doors.jpg',
+  },
+  {
+    id: 'garden',
+    name: 'Garden & Outdoor',
+    description: 'Gardening tools and outdoor equipment.',
+    icon: Trees,
+    image: 'images/categories/garden.jpg',
+  },
+  {
+    id: 'solar',
+    name: 'Solar Systems',
+    description: 'Solar panels, inverters and accessories.',
+    icon: Sun,
+    image: 'images/categories/solar.jpg',
+  },
+  {
+    id: 'batteries',
+    name: 'Lithium Batteries',
+    description: 'Lithium batteries and energy storage.',
+    icon: BatteryCharging,
+    image: 'images/categories/batteries.jpg',
+  },
+  {
+    id: 'generators',
+    name: 'Generators & Power Solutions',
+    description: 'Generators and backup power equipment.',
+    icon: Power,
+    image: 'images/categories/generators.jpg',
+  },
+  {
+    id: 'tiles',
+    name: 'Tiles & Flooring',
+    description: 'Tiles, flooring materials and accessories.',
+    icon: BrickWall,
+    image: 'images/categories/tiles.jpg',
+  }
+];
